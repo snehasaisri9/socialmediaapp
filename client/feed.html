@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Feed</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<button onclick="logout()">Logout</button>
+<div class="container">
+    <div class="container">
+
+    <h2>Welcome to Feed</h2>
+    <a href="profile.html" style="display:inline-block; margin-bottom:15px;">
+    👤 Go to Profile
+</a>
+</div>
+    <!-- Create Post Box -->
+    <div class="postText">
+        <textarea id="postText" placeholder="What's on your mind?"></textarea>
+        <button onclick="createPost()">Post</button>
+    </div>
+
+    <!-- Posts will appear here -->
+    <div id="posts"></div>
+
+</div>
+
+<script src="app.js">
+    let user = localStorage.getItem("user");
+if (!user) {
+    alert("Please login first");
+    window.location.href = "index.html";
+}
+</script>
+</body>
+</html>

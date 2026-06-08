@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>User Profile</h2>
+
+    <p><b>Username:</b> <span id="username"></span></p>
+
+    <button onclick="logout()">Logout</button>
+
+    <hr>
+
+    <h3>Your Posts</h3>
+    <div id="myPosts"></div>
+
+</div>
+<a href="feed.html">← Back to Feed</a>
+<script src="app.js">
+    let user = localStorage.getItem("user");
+if (!user) {
+    alert("Please login first");
+    window.location.href = "index.html";
+}
+</script>
+</body>
+</html>
